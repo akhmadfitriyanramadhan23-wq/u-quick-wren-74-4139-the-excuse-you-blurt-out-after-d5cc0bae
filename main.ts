@@ -1,5 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
+// One line, blurted the second prod goes dark: Deploy was staging's dare,
+// the tab was prod's, and the tab chose violence.
 const ENTRY =
   "I only clicked Deploy because staging dared me — turns out staging and prod share a tab, and the tab chose violence.";
 
